@@ -2,6 +2,8 @@
 
 **Étudiant : LOGOLOGOFOLAU Manaïa**
 
+Dépôt git : https://github.com/Br4tha/mediatheque
+
 Rendu : archive zip du projet (sans `node_modules`, à réinstaller avec `npm install`).
 
 Lancer le projet (Node ≥ 22.12) :
